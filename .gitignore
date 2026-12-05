@@ -1,0 +1,18 @@
+
+
+# Zwischenergebnis der Datengenerierung (aus Skript 01)
+# Grund: wird nicht in Power BI geladen
+data/clean/
+
+# Persönliche Unterlagen, nicht veröffentlichen
+privat/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor und Betriebssystem
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
