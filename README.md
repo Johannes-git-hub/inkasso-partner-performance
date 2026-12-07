@@ -8,6 +8,7 @@ Als mögliche Ursachen der Abweichungen wurden die folgenden Möglichkeiten unte
 - **Fallstruktur** (Art der Fälle, z. B. Branche und Forderungshöhe)
 - **Bearbeitungsgeschwindigkeit** (wie schnell Fälle abgeschlossen werden)  /
 
+
 > **Hinweis:** Alle Daten sind **synthetisch** (per Python erzeugt). Es gibt keine echten Kunden-, Partner- oder Unternehmensdaten. Die Auffälligkeiten sind bewusst eingebaut, gezeigt wird das **Vorgehen**, kein echtes Geschäftsergebnis.
 
 ![Überblick](reports/img/ueberblick.png)
