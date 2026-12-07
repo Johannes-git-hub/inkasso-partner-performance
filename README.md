@@ -6,11 +6,14 @@ Anfertigung eines Power-BI-Projekts zur Untersuchung der Leitfrage:
 Als mögliche Ursachen der Abweichungen wurden die folgenden Möglichkeiten untersucht:
 - **Fallvolumen** (Anzahl der Fälle, die ein Partner bekommt)
 - **Fallstruktur** (Art der Fälle, z. B. Branche und Forderungshöhe)
-- **Bearbeitungsgeschwindigkeit** (wie schnell Fälle abgeschlossen werden)  \
+- **Bearbeitungsgeschwindigkeit** (wie schnell Fälle abgeschlossen werden)  
 
+<br>
 
 > **Hinweis:** Alle Daten sind **synthetisch** (per Python erzeugt). Es gibt keine echten Kunden-, Partner- oder Unternehmensdaten. Die Auffälligkeiten sind bewusst eingebaut, gezeigt wird das **Vorgehen**, kein echtes Geschäftsergebnis.
 
+
+## Vorschau des Power-BI Projekts
 ![Überblick](reports/img/ueberblick.png)
 
 Weitere Seiten: [Abweichungsanalyse](reports/img/abweichungsanalyse.png) und [Partner-Detail für Partner G](reports/img/partner-detail-partner-g.png).
