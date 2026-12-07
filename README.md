@@ -3,10 +3,10 @@
 Anfertigung eines Power-BI-Projekts zur Untersuchung der Leitfrage:
 **Welche Rückführung liefern die Inkasso-Partner im Vergleich zum Plan, und woran liegen die Abweichungen?**
 
-Als mögliche Ursachen der Abweichungen wurden untersucht:
+Als mögliche Ursachen der Abweichungen wurden die folgenden Möglichkeiten untersucht:
 - **Fallvolumen** (Anzahl der Fälle, die ein Partner bekommt)
 - **Fallstruktur** (Art der Fälle, z. B. Branche und Forderungshöhe)
-- **Bearbeitungsgeschwindigkeit** (wie schnell Fälle abgeschlossen werden)
+- **Bearbeitungsgeschwindigkeit** (wie schnell Fälle abgeschlossen werden)  
 
 > **Hinweis:** Alle Daten sind **synthetisch** (per Python erzeugt). Es gibt keine echten Kunden-, Partner- oder Unternehmensdaten. Die Auffälligkeiten sind bewusst eingebaut, gezeigt wird das **Vorgehen**, kein echtes Geschäftsergebnis.
 
@@ -16,7 +16,7 @@ Weitere Seiten: [Abweichungsanalyse](reports/img/abweichungsanalyse.png) und [Pa
 
 ## Worum geht es?
 
-Ein Team steuert 12 Partner in 7 Ländern. Es braucht ein Reporting, das Leistung fair vergleicht (Ist gegen Plan), Abweichungen sichtbar macht und bei einer Auffälligkeit die Ursachensuche unterstützt.
+Ein Team steuert 12 Partner in 7 Ländern. Es braucht ein Reporting, das Leistung möglichst fair nach bestehenden Kriterien vergleicht (Ist gegen Plan), Abweichungen sichtbar macht und bei einer Auffälligkeit die Ursachensuche unterstützt.
 
 - 20.500 Fälle (Eingang Januar 2024 bis Juni 2026), 12 Partner, 7 Länder, 3 Branchen
 - Gesamte Rückführungsquote rund 30 % (nur abgeschlossene Fälle: rund 32 %), Zielerreichung gesamt rund 100 %
@@ -85,12 +85,13 @@ Der Bericht ist zum Ausprobieren gebaut. Screenshots und PDF zeigen nur den Star
 1. **Überblick:** Die Slicer „Eingangsjahr" und „Land des Partners" setzen, alle Visuals reagieren. Am Säulendiagramm gilt: Die neuesten Eingangsmonate sind noch unvollständig, weil viele Fälle offen sind.
 2. **Abweichungsanalyse:** In der Matrix lassen sich die Jahre über das Plus-Symbol vor dem Jahr in Quartale aufklappen. Partner G liegt bei der Zielerreichung über 100 %. In den Vergleichstabellen (Eingänge März bis Mai 2026) hat Partner G dagegen die niedrigste Rückführungsquote und den höchsten Anteil offener Fälle.
 3. **Drill-through:** Auf der Seite „Überblick" in der Tabelle „Partnerübersicht" Rechtsklick auf „Partner G", dann *Drillthrough → Partner-Detail*. Die Seite „Partner-Detail" zeigt nun die Fälle je Monat, die Quote, Ist gegen Plan und die Branchen dieses Partners. Zurück geht es mit der Pfeil-Schaltfläche oben links (in Power BI Desktop mit Strg+Klick).
-4. **Zum Nachdenken:** Warum liegt die Zielerreichung von Partner G über 100 %, obwohl seine Quote einbricht? Die Auflösung steht in [Analyse Partner G](docs/05_analyse_partner_g.md).
+4. **Für motivierte Leser zum Reindenken in das Projekt:** Warum liegt die Zielerreichung von Partner G über 100 %, obwohl seine Quote einbricht? Die Auflösung steht in [Analyse Partner G](docs/05_analyse_partner_g.md).
 
 ## Projekt ansehen und ausführen
 
-- **Ohne Power BI:** Screenshots in `reports/img/` und PDF-Export in `reports/`. Die `.pbix`-Datei lässt sich auf GitHub herunterladen, aber nicht im Browser ansehen. Sie öffnet sich nur mit Power BI Desktop (Windows).
-- **Mit Power BI Desktop:** `powerbi/inkasso_partner_performance.pbix` öffnen. Der Ordnerpfad zu den CSV-Dateien steht an genau einer Stelle: *Start → Daten transformieren → Parameter verwalten*, Parameter `DatenOrdner` (mit abschließendem Backslash, z. B. `C:\inkasso-partner-performance\data\final\`). Danach *Schließen & Übernehmen*. Beträge werden mit Gebietsschema *Englisch (USA)* gelesen, weil die CSV-Dateien einen Dezimalpunkt nutzen.
+- **Ohne Power BI:** Screenshots in `reports/img/` und PDF-Export in `reports/`. Die `.pbix`-Datei lässt sich auf GitHub herunterladen. Sie öffnet sich nur mit Power BI Desktop (Windows).
+- **Mit Power BI Desktop:** `powerbi/inkasso_partner_performance.pbix` öffnen. Der Ordnerpfad zu den CSV-Dateien ist an folgender Stelle zu finden: *Start → Daten transformieren → Parameter verwalten*, Parameter `DatenOrdner` (mit abschließendem Backslash, z. B. `C:\inkasso-partner-performance\data\final\`). Danach *Schließen & Übernehmen*. 
+Beachte: Beträge werden mit Gebietsschema *Englisch (USA)* gelesen, weil die CSV-Dateien einen Dezimalpunkt nutzen.
 - **Daten neu erzeugen** (optional, Python 3, `pip install -r requirements.txt`; die fertigen Dateien liegen bereits in `data/final/`), aus dem Hauptordner:
 
 ```
